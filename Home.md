@@ -4,7 +4,7 @@ Welcome to the Wargame wiki!
 
 * fix the camera
 * settings 
-** change movement speed
+* change movement speed
 
 # To Do
 
