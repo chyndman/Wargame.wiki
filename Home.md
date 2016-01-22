@@ -2,10 +2,10 @@ Welcome to the Wargame wiki!
 
 #Important Goals
 
-* fix the camera
-* settings 
+* fix and smooth the camera (Ashwin)
+* settings (Peter)
 * change movement speed
-
+* add units/cities
 # To Do
 
 * Derpina
@@ -19,3 +19,9 @@ Welcome to the Wargame wiki!
 * place cities
 
 * randomly name cities
+
+#way down the line
+
+*scenario editor
+
+*lobby server
